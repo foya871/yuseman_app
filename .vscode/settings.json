@@ -1,0 +1,10 @@
+{
+  "commentTranslate.hover.enabled": true,
+  "commentTranslate.hover.concise": true,
+  "commentTranslate.hover.content": true,
+  "commentTranslate.sourceLanguage": "en",
+  "commentTranslate.targetLanguage": "zh-CN",
+  "commentTranslate.selectTargetLanguageWhenReplacing": true,
+  "commentTranslate.hover.string": false,
+  "commentTranslate.hover.variable": false
+}
